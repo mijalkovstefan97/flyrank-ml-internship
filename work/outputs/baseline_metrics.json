@@ -1,0 +1,11 @@
+{
+  "n_examples": 20000,
+  "base_decline_rate": 0.3589,
+  "precision_at_50": 0.7,
+  "precision_at_20": 0.65,
+  "false_positives_top_20": 7,
+  "score_features": [
+    "impressions_15d",
+    "days_with_clicks"
+  ]
+}
